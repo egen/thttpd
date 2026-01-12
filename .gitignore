@@ -13,3 +13,4 @@ extras/makeweb
 mime_encodings.h
 mime_types.h
 thttpd
+tests/integration/target/
